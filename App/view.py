@@ -144,7 +144,7 @@ def main():
             print("Primer libro cargado:\n" + str(first) + "\n")
 
             # TODO: Mods de Est-2 en el Lab 2
-            last = last_book(app)
+            last = last_book(app
             print("Último libro cargado: \n" + str(last) + "\n")
 
         elif int(inputs[0]) == 2:
